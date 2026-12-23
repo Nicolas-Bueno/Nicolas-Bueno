@@ -1,60 +1,60 @@
-# Hey guys! I'm Nicolas Bueno 👋
+# Olá! Eu sou Nicolas Bueno 👋
 
-💻 Backend Developer in progress  
-☕ Studying **Java, Spring Boot and Microservices**  
-🚀 Focused on becoming a **Java Backend Developer**  
-📚 Always learning and building projects  
+💻 Estudante de Engenharia de Software na **PUC Minas**   
+🎓 Técnico em Desenvolvimento de Sistemas **Senac Rs**      
+☕ Focado em **Java, Spring Boot e Desenvolvimento Backend**  
+🚀 Desenvolvendo projetos com **APIs REST, MySQL e Microsserviços**  
+📚 Sempre aprendendo, praticando e evoluindo.
 
 ---
 
-## 🚀 Tech Stack
+## 🚀 Tecnologias e Ferramentas
 
 <p align="center">
   <img height="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
   <img height="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg">
   <img height="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
   <img height="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg">
-  <img height="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img height="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img height="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
+  <img height="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/maven/maven-original.svg">
+  <img height="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
+  <img height="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg">
 </p>
 
 ---
 
-## 🔥 GitHub Streak
+## 🔥 Minha evolução no GitHub
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Nicolas-Bueno&theme=midnight-purple"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Nicolas-Bueno&theme=midnight-purple"/>
 </p>
 
 ---
 
-## 📌 Current Projects
+## 💻 Projetos em Destaque
 
-🔹 Investment Aggregator (Java + Spring Boot + MySQL)  
-🔹 Coworking Hub API (Authentication with JWT)  
-🔹 Studying Microservices Architecture  
+
+🔹 **Microsserviços com Spring** — Estudos práticos sobre arquitetura de microsserviços.
 
 ---
 
-## 📫 Contact
+## 📚 Atualmente estudando
+
+- Desenvolvimento backend com Java e Spring Boot.
+- Construção de APIs REST.
+- Arquitetura de microsserviços.
+- Autenticação e autorização com JWT.
+- Engenharia de Software.
+- Docker e conteinerização.
+
+---
+
+## 📫 Entre em contato
 
 <p align="center">
-<a href="https://www.linkedin.com">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:seuemail@email.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+  <a href="https://www.linkedin.com/in/nicolas-brian/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:nicolasbrian202@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
 </p>
-
----
-
-## 👀 Profile Views
-
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=Nicolas-Bueno&color=blueviolet"/>
-</p>
-
----
