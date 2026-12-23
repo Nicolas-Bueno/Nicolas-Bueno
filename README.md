@@ -1,6 +1,6 @@
 # Olá! Eu sou Nicolas Bueno 👋
 
-💻 Estudante de Engenharia de Software na **PUC Minas**   
+💻 Estudante de Analise e Desenvolvimento de Sistemas na **PUC Minas**   
 🎓 Técnico em Desenvolvimento de Sistemas **Senac Rs**      
 ☕ Focado em **Java, Spring Boot e Desenvolvimento Backend**  
 🚀 Desenvolvendo projetos com **APIs REST, MySQL e Microsserviços**  
