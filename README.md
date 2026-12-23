@@ -1,7 +1,7 @@
 # Olá! Eu sou Nicolas Bueno 👋
 
-💻 Estudante de Analise e Desenvolvimento de Sistemas na **PUC Minas**   
-🎓 Técnico em Desenvolvimento de Sistemas **Senac Rs**      
+💻 Estudante de Análise e Desenvolvimento de Sistemas na **PUC Minas**   
+🎓 Técnico em Desenvolvimento de Sistemas **Senac RS**      
 ☕ Focado em **Java, Spring Boot e Desenvolvimento Backend**  
 🚀 Desenvolvendo projetos com **APIs REST, MySQL e Microsserviços**  
 📚 Sempre aprendendo, praticando e evoluindo.
@@ -35,6 +35,10 @@
 
 🔹 **Microsserviços com Spring** — Estudos práticos sobre arquitetura de microsserviços.
 
+🔹 **VendasNB** — Sistema de ponto de venda, PDV, desenvolvido em Java.
+
+🔹 **Mesa Booking** — Sistema de reserva de mesas, desenvolvido como TCC do curso técnico em desenvolvimento de sistemas.
+
 ---
 
 ## 📚 Atualmente estudando
@@ -43,7 +47,7 @@
 - Construção de APIs REST.
 - Arquitetura de microsserviços.
 - Autenticação e autorização com JWT.
-- Engenharia de Software.
+- Teste com JUnit e Mockito.
 - Docker e conteinerização.
 
 ---
